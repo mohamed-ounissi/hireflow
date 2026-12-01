@@ -1,0 +1,31 @@
+# personal notes (public version is ROADMAP.md)
+PLAN.md
+notes/
+
+node_modules/
+dist/
+.next/
+coverage/
+*.log
+
+# env & secrets
+.env
+.env.*
+!.env.example
+
+# terraform
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfvars
+
+# kube / helm
+kubeconfig*
+charts/**/charts/
+*.tgz
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/*
+!.vscode/extensions.json
