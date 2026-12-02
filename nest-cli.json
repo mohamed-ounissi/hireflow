@@ -1,0 +1,32 @@
+{
+  "$schema": "https://json.schemastore.org/nest-cli",
+  "collection": "@nestjs/schematics",
+  "sourceRoot": "apps/hireflow/src",
+  "compilerOptions": {
+    "deleteOutDir": true,
+    "builder": "rspack",
+    "tsConfigPath": "apps/hireflow/tsconfig.app.json"
+  },
+  "monorepo": true,
+  "root": "apps/hireflow",
+  "projects": {
+    "api-gateway": {
+      "type": "application",
+      "root": "apps/api-gateway",
+      "entryFile": "main",
+      "sourceRoot": "apps/api-gateway/src",
+      "compilerOptions": {
+        "tsConfigPath": "apps/api-gateway/tsconfig.app.json"
+      }
+    },
+    "hireflow": {
+      "type": "application",
+      "root": "apps/hireflow",
+      "entryFile": "main",
+      "sourceRoot": "apps/hireflow/src",
+      "compilerOptions": {
+        "tsConfigPath": "apps/hireflow/tsconfig.app.json"
+      }
+    }
+  }
+}
